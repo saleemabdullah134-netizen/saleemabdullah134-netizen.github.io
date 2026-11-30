@@ -1,0 +1,38 @@
+# ==========================================================================
+# SECURITY & REPO HYGIENE — NEVER PUSH RAW, PRIVATE, OR HEAVY SOURCE DATA
+# ==========================================================================
+
+# Raw local source folder (keep private & local on D:\)
+MY_PORTFOLIO_DATA/
+
+# Private documents, resumes, credentials & secrets
+*.pdf
+*.doc
+*.docx
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+secrets.*
+credentials.*
+
+# Local helper batch/python scripts (optional to keep local-only)
+PREVIEW_SITE.bat
+SYNC_MY_ASSETS.bat
+CHECK_BEFORE_PUBLISH.bat
+PUSH_UPDATES_TO_GITHUB.bat
+sync_assets.py
+preflight_check.py
+PUBLISH_AND_SEO_GUIDE.md
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+__pycache__/
+.vscode/
